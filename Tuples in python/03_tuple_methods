@@ -1,0 +1,3 @@
+tu = (4,6,87,12,465,6,12)
+print( tu.count(12))
+print( tu.index(12))
